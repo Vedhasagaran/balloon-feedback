@@ -152,9 +152,9 @@ Contributions welcome! Please open an issue or PR.
 
 ## 🔗 Links
 
-- [GitHub](https://github.com/vedhasagaran/balloon-feedback-react)
+- [GitHub](https://github.com/vedhasagaran/balloon-feedback)
 - [npm](https://www.npmjs.com/package/@vedhasagaran/balloon-feedback)
-- [Demo](https://vedhasagaran.dev)
+<!-- - [Demo](https://vedhasagaran.dev) -->
 
 ---
 
